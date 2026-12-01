@@ -5,8 +5,8 @@
 <h1 align="center">Wasserentnahmestellen — Löschkarte.app</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Datens%C3%A4tze-993.712-23302a" alt="Datensätze: 993.712">
-  <img src="https://img.shields.io/badge/Stand-2026--11--29-7a8a6f" alt="Stand: 2026-11-29">
+  <img src="https://img.shields.io/badge/Datens%C3%A4tze-993.714-23302a" alt="Datensätze: 993.714">
+  <img src="https://img.shields.io/badge/Stand-2026--11--30-7a8a6f" alt="Stand: 2026-11-30">
   <img src="https://img.shields.io/badge/Lizenz-ODbL%201.0-b23a2e" alt="Lizenz: ODbL 1.0">
   <img src="https://img.shields.io/badge/Format-GeoJSON-5b6b60" alt="Format: GeoJSON">
 </p>
@@ -23,8 +23,8 @@ OpenStreetMap.
 Offsite-Backup und als Bulk-Download für alle, die den kompletten Datenbestand
 möchten, ohne die REST-API zu paginieren.
 
-- **Letzte Datenänderung:** 2026-11-29
-- **Datensätze:** 993.712
+- **Letzte Datenänderung:** 2026-11-30
+- **Datensätze:** 993.714
 
 ## Lizenz
 
@@ -61,7 +61,7 @@ damit jede Datei handhabbar bleibt.
 | [`data/baden-wurttemberg.part-02.geojson`](data/baden-wurttemberg.part-02.geojson) | 11.259 |
 | [`data/bayern.geojson`](data/bayern.geojson) | 100.000 |
 | [`data/bayern.part-02.geojson`](data/bayern.part-02.geojson) | 100.000 |
-| [`data/bayern.part-03.geojson`](data/bayern.part-03.geojson) | 36.276 |
+| [`data/bayern.part-03.geojson`](data/bayern.part-03.geojson) | 36.318 |
 | [`data/berlin.geojson`](data/berlin.geojson) | 13.352 |
 | [`data/brandenburg.geojson`](data/brandenburg.geojson) | 34.357 |
 | [`data/bremen.geojson`](data/bremen.geojson) | 2.572 |
@@ -69,11 +69,11 @@ damit jede Datei handhabbar bleibt.
 | [`data/hessen.geojson`](data/hessen.geojson) | 64.951 |
 | [`data/mecklenburg-vorpommern.geojson`](data/mecklenburg-vorpommern.geojson) | 10.075 |
 | [`data/niedersachsen.geojson`](data/niedersachsen.geojson) | 100.000 |
-| [`data/niedersachsen.part-02.geojson`](data/niedersachsen.part-02.geojson) | 36.238 |
+| [`data/niedersachsen.part-02.geojson`](data/niedersachsen.part-02.geojson) | 36.239 |
 | [`data/nordrhein-westfalen.geojson`](data/nordrhein-westfalen.geojson) | 100.000 |
 | [`data/nordrhein-westfalen.part-02.geojson`](data/nordrhein-westfalen.part-02.geojson) | 19.845 |
-| [`data/ohne-zuordnung.geojson`](data/ohne-zuordnung.geojson) | 77.130 |
-| [`data/rheinland-pfalz.geojson`](data/rheinland-pfalz.geojson) | 39.685 |
+| [`data/ohne-zuordnung.geojson`](data/ohne-zuordnung.geojson) | 77.087 |
+| [`data/rheinland-pfalz.geojson`](data/rheinland-pfalz.geojson) | 39.687 |
 | [`data/saarland.geojson`](data/saarland.geojson) | 9.363 |
 | [`data/sachsen-anhalt.geojson`](data/sachsen-anhalt.geojson) | 13.233 |
 | [`data/sachsen.geojson`](data/sachsen.geojson) | 33.282 |
