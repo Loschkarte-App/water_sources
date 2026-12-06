@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Datens%C3%A4tze-993.729-23302a" alt="Datensätze: 993.729">
-  <img src="https://img.shields.io/badge/Stand-2026--12--04-7a8a6f" alt="Stand: 2026-12-04">
+  <img src="https://img.shields.io/badge/Stand-2026--12--06-7a8a6f" alt="Stand: 2026-12-06">
   <img src="https://img.shields.io/badge/Lizenz-ODbL%201.0-b23a2e" alt="Lizenz: ODbL 1.0">
   <img src="https://img.shields.io/badge/Format-GeoJSON-5b6b60" alt="Format: GeoJSON">
 </p>
@@ -23,7 +23,7 @@ OpenStreetMap.
 Offsite-Backup und als Bulk-Download für alle, die den kompletten Datenbestand
 möchten, ohne die REST-API zu paginieren.
 
-- **Letzte Datenänderung:** 2026-12-04
+- **Letzte Datenänderung:** 2026-12-06
 - **Datensätze:** 993.729
 
 ## Lizenz
@@ -69,10 +69,10 @@ damit jede Datei handhabbar bleibt.
 | [`data/hessen.geojson`](data/hessen.geojson) | 64.951 |
 | [`data/mecklenburg-vorpommern.geojson`](data/mecklenburg-vorpommern.geojson) | 10.075 |
 | [`data/niedersachsen.geojson`](data/niedersachsen.geojson) | 100.000 |
-| [`data/niedersachsen.part-02.geojson`](data/niedersachsen.part-02.geojson) | 36.239 |
+| [`data/niedersachsen.part-02.geojson`](data/niedersachsen.part-02.geojson) | 36.249 |
 | [`data/nordrhein-westfalen.geojson`](data/nordrhein-westfalen.geojson) | 100.000 |
 | [`data/nordrhein-westfalen.part-02.geojson`](data/nordrhein-westfalen.part-02.geojson) | 19.845 |
-| [`data/ohne-zuordnung.geojson`](data/ohne-zuordnung.geojson) | 77.100 |
+| [`data/ohne-zuordnung.geojson`](data/ohne-zuordnung.geojson) | 77.090 |
 | [`data/rheinland-pfalz.geojson`](data/rheinland-pfalz.geojson) | 39.687 |
 | [`data/saarland.geojson`](data/saarland.geojson) | 9.363 |
 | [`data/sachsen-anhalt.geojson`](data/sachsen-anhalt.geojson) | 13.233 |
