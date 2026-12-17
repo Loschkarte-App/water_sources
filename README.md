@@ -5,8 +5,8 @@
 <h1 align="center">Wasserentnahmestellen — Löschkarte.app</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Datens%C3%A4tze-993.741-23302a" alt="Datensätze: 993.741">
-  <img src="https://img.shields.io/badge/Stand-2026--12--15-7a8a6f" alt="Stand: 2026-12-15">
+  <img src="https://img.shields.io/badge/Datens%C3%A4tze-993.742-23302a" alt="Datensätze: 993.742">
+  <img src="https://img.shields.io/badge/Stand-2026--12--16-7a8a6f" alt="Stand: 2026-12-16">
   <img src="https://img.shields.io/badge/Lizenz-ODbL%201.0-b23a2e" alt="Lizenz: ODbL 1.0">
   <img src="https://img.shields.io/badge/Format-GeoJSON-5b6b60" alt="Format: GeoJSON">
 </p>
@@ -23,8 +23,8 @@ OpenStreetMap.
 Offsite-Backup und als Bulk-Download für alle, die den kompletten Datenbestand
 möchten, ohne die REST-API zu paginieren.
 
-- **Letzte Datenänderung:** 2026-12-15
-- **Datensätze:** 993.741
+- **Letzte Datenänderung:** 2026-12-16
+- **Datensätze:** 993.742
 
 ## Lizenz
 
@@ -61,7 +61,7 @@ damit jede Datei handhabbar bleibt.
 | [`data/baden-wurttemberg.part-02.geojson`](data/baden-wurttemberg.part-02.geojson) | 11.263 |
 | [`data/bayern.geojson`](data/bayern.geojson) | 100.000 |
 | [`data/bayern.part-02.geojson`](data/bayern.part-02.geojson) | 100.000 |
-| [`data/bayern.part-03.geojson`](data/bayern.part-03.geojson) | 36.319 |
+| [`data/bayern.part-03.geojson`](data/bayern.part-03.geojson) | 36.320 |
 | [`data/berlin.geojson`](data/berlin.geojson) | 13.352 |
 | [`data/brandenburg.geojson`](data/brandenburg.geojson) | 34.357 |
 | [`data/bremen.geojson`](data/bremen.geojson) | 2.572 |
