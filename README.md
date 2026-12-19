@@ -5,7 +5,7 @@
 <h1 align="center">Wasserentnahmestellen — Löschkarte.app</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Datens%C3%A4tze-993.742-23302a" alt="Datensätze: 993.742">
+  <img src="https://img.shields.io/badge/Datens%C3%A4tze-993.745-23302a" alt="Datensätze: 993.745">
   <img src="https://img.shields.io/badge/Stand-2026--12--18-7a8a6f" alt="Stand: 2026-12-18">
   <img src="https://img.shields.io/badge/Lizenz-ODbL%201.0-b23a2e" alt="Lizenz: ODbL 1.0">
   <img src="https://img.shields.io/badge/Format-GeoJSON-5b6b60" alt="Format: GeoJSON">
@@ -24,7 +24,7 @@ Offsite-Backup und als Bulk-Download für alle, die den kompletten Datenbestand
 möchten, ohne die REST-API zu paginieren.
 
 - **Letzte Datenänderung:** 2026-12-18
-- **Datensätze:** 993.742
+- **Datensätze:** 993.745
 
 ## Lizenz
 
@@ -72,7 +72,7 @@ damit jede Datei handhabbar bleibt.
 | [`data/niedersachsen.part-02.geojson`](data/niedersachsen.part-02.geojson) | 36.250 |
 | [`data/nordrhein-westfalen.geojson`](data/nordrhein-westfalen.geojson) | 100.000 |
 | [`data/nordrhein-westfalen.part-02.geojson`](data/nordrhein-westfalen.part-02.geojson) | 19.845 |
-| [`data/ohne-zuordnung.geojson`](data/ohne-zuordnung.geojson) | 77.098 |
+| [`data/ohne-zuordnung.geojson`](data/ohne-zuordnung.geojson) | 77.101 |
 | [`data/rheinland-pfalz.geojson`](data/rheinland-pfalz.geojson) | 39.687 |
 | [`data/saarland.geojson`](data/saarland.geojson) | 9.363 |
 | [`data/sachsen-anhalt.geojson`](data/sachsen-anhalt.geojson) | 13.233 |
